@@ -1,0 +1,1 @@
+Deploy all files together to an HTTPS static host. Open the deployed URL online on your phone, then install via Chrome or Safari. Test offline before travel. Export JSON from the old app and restore on mobile. Data is local to each browser/origin; no cloud sync or authentication. Keep backups.
